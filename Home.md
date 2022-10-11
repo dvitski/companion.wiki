@@ -1,5 +1,1 @@
-This page is under construction!
-
----
-
-https://modrinth.com/mod/mcci | https://andante.dev
+https://modrinth.com/mod/mccic | https://andante.dev/mccic
