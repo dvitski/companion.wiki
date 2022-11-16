@@ -1,1 +1,1 @@
-https://modrinth.com/mod/mccic | https://andante.dev/mccic
+https://modrinth.com/mod/mccic | https://mccic.andante.dev
